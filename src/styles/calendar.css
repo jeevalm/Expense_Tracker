@@ -1,0 +1,46 @@
+/* Custom styles for react-day-picker */
+.rdp-custom {
+  --rdp-accent-color: #2563eb;
+  --rdp-background-color: #dbeafe;
+}
+
+.rdp-custom .rdp-day_button {
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.rdp-custom .rdp-day_button:hover:not(.rdp-day_selected) {
+  background-color: #f3f4f6;
+}
+
+.rdp-custom .rdp-selected .rdp-day_button {
+  background: linear-gradient(to right, #2563eb, #9333ea);
+  color: white;
+  font-weight: 600;
+}
+
+.rdp-custom .rdp-today:not(.rdp-selected) .rdp-day_button {
+  background-color: #dbeafe;
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+.rdp-custom .rdp-month_caption {
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.rdp-custom .rdp-nav button {
+  border-radius: 0.5rem;
+}
+
+.rdp-custom .rdp-nav button:hover {
+  background-color: #f3f4f6;
+}
+
+.rdp-custom .rdp-weekday {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #6b7280;
+}
